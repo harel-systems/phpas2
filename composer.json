@@ -19,17 +19,18 @@
     "license": "MIT",
     "require": {
         "php": "^7.1 || ^7.2 || ^7.3 || ^7.4 || ^8.0 || ^8.1",
+        "ext-ctype": "*",
         "ext-openssl": "*",
         "ext-zlib": "*",
-        "ext-ctype": "*",
         "guzzlehttp/guzzle": "^6.5 || ^7.0",
         "phpseclib/phpseclib": "^3.0.8",
-        "psr/log": "^2.0"
+        "psr/log": "^3.0",
+        "web-auth/webauthn-lib": "^6.0"
     },
     "require-dev": {
         "friendsofphp/php-cs-fixer": "^3.1",
         "phpunit/phpunit": "^9.6.11",
-        "symfony/var-dumper": "^4.0"
+        "symfony/var-dumper": "7.4"
     },
     "autoload": {
         "psr-4": {
